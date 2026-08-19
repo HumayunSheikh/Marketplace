@@ -1,0 +1,90 @@
+/*
+==========================================
+   Container Wide Design
+==========================================
+*/
+
+@media only screen and (min-width: 1400px) {
+    .container {
+        max-width: 1420px;    
+    }
+  }
+
+
+/*
+==========================================
+   Navbar  Design
+==========================================
+*/
+
+
+  @media only screen and (max-width: 990px) {
+   
+.navbar-nav .nav-item{
+   margin: 4px 12px;
+
+  }
+
+
+.navbar-nav .nav-item.active a::after{
+    content: '';
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background-color: #e4670f;
+    position: absolute;
+    bottom: -2px;
+    left: 4%;
+}
+
+
+  }
+
+
+
+/*
+==========================================
+   Cards  Design
+==========================================
+*/
+
+
+@media only screen and (max-width: 1000px) {
+
+  .card-title {
+    font-size: 17px;
+    line-height: 21px;
+    color: #1f1f1f;
+    font-weight: 500;
+}
+
+.C_card .price_start {
+    font-size: 17px;
+    color: #545454;
+}
+
+.rating_like {
+    font-size: 17px;
+}
+
+.sort_selling .view_all{
+    font-size: 15px;
+}
+
+}
+  
+
+
+
+
+@media only screen and (max-width: 500px) {
+.explore_more_section h6 {
+  font-size: 28px;
+  line-height: 40px;
+}
+
+section.explore_more_section {
+  margin-top: 48px;
+}
+
+}
